@@ -56,7 +56,7 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
       <label>Image URL</label>
       <input name="imageUrl" value={formData.imageUrl} onChange={handleChange} />
 
-      <label></label>
+      <label>Stock Quantity</label>
       <input name="StockQuantity" value={formData.StockQuantity} onChange={handleChange} />  
 
       <button className="btn primary" type="submit">{submitText}</button>
